@@ -65,3 +65,34 @@ jobs:
 
 ## Environment Variables
 Configure secrets in GitHub repository settings for sensitive data.
+
+
+
+## Prompt
+## Can you create the NestJS Rest Application in mvc format
+
+---
+
+### Sample NestJS MVC App
+
+A new NestJS application has been generated in the `nest-app` subfolder. It
+uses the standard module/controller/service layering, which corresponds to MVC
+for a REST API. The scaffolded `AppController` exposes a basic GET endpoint.
+
+#### Running the sample
+1. `cd ai-dev-playground\nest-app`
+2. `npm install` (only once)
+3. `npm run start:dev` to launch the development server
+
+The server listens on port 3000 by default; hitting `/` returns a simple "Hello
+World!" response. Extend or replace controllers and services to build your own
+routes.
+
+By default the application runs at:
+
+```
+http://localhost:3000/
+```
+
+You can also specify a different host or port via environment variables or CLI
+options if needed.
